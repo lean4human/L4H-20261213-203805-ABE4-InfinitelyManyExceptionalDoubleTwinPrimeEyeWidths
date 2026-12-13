@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "下界严格。现有两项满足各自以下的界，并且两项都属于原文指定余数类。",
+      "clause": "source-1",
+      "conclusion": "证明将给出每个界以上的例外，否证则能排除某个界以上的所有例外。",
+      "definitions": "最小邻点仍由较小中心减去列宽产生。余数及八项素性都显式保留。",
+      "dependencies": "原文以 Hardy–Littlewood 素数元组猜想作为动机。Lean 只使用素性与自然数，并未把该猜想假定为真。",
+      "hypotheses": "宽度至少五，除以三十余十三，最小邻点五。两个中心还须满足共享谓词。",
+      "nonvacuity": "在界十二时可取十三，在界一千二百七十二时可取一千二百七十三，两者都有精确坐标。",
+      "quantifiers": "每个自然数界都有一个严格超过它的列宽，并存在两个自然中心，等价于列宽无上界。",
+      "scope_and_credit": "固定版第十一行给出无穷性预期。有限核验及另一条余数定理都未解决它。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c1e11daf6db976ec79b72a16ded9042dc44f83ee6108d77e7d16bbd86a812888",
+  "repository": "lean4human/L4H-20261213-203805-ABE4-InfinitelyManyExceptionalDoubleTwinPrimeEyeWidths",
+  "reviewer_operation": "site-review-qCCmxSMZA28E9kdFuMDIzfwv1kH3_5YBBozNJxBTRew",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第十一行以素数元组猜想作为动机。冻结陈述保留无穷性问题，给每个界要求一个超过该界的见证。没有把有限证据当作一般解。 已核对固定版的原句、上下文以及该条发布稿件和 Lean 的对应关系。",
+  "source_digest": "da6c109b013b8f88ea621e2a9dbe810bb4785782a8379b80f04ae947549ad292",
+  "target_id": "proposition"
+}

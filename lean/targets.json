@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9a14bc0b324507da20c6cf3efc4842ea98f710fe059a552b2dc259c19d696054",
-      "source": {
-        "revision": "b22c015767ad0f144fa034bcee97dbda03aab3f3",
-        "path": "README.md",
-        "sha256": "da6c109b013b8f88ea621e2a9dbe810bb4785782a8379b80f04ae947549ad292",
-        "authors": [
-          "Li Jingtao"
-        ],
-        "locator": "Comments, conjectured infinitude of the exceptions, line 11",
-        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
-      },
       "reading": {
         "en": {
           "statement": "For every bound $B$ is there a width $k>B$ congruent to $13$ modulo $30$ with a strict double eye and smallest constituent prime $n_1-k=5$?",
@@ -35,7 +23,43 @@
           "title": "例外双孪生素数图形列宽的无穷性",
           "value": "该猜想询问已知的例外是否可以扩展到任意大的列宽。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Widths thirteen and 1273 are finite witnesses. The generalized prime-tuples prediction does not constitute an unconditional proof.",
+        "correspondence": {
+          "conclusion": "For every bound $B$ is there a width $k>B$ congruent to $13$ modulo $30$ with a strict double eye and smallest constituent prime $n_1-k=5$?",
+          "correspondence": "The natural-number bound is equivalent to infinitude of the relevant width set. For k equal to thirty m plus thirteen, the down-right case has a composite neighbor and the down-left case requires five specified linear forms to be prime. This reduction was checked in Lean. No known solution was found.",
+          "definitions": "The two centers have exactly the source’s neighbor tests and one of its two diagonal offsets.",
+          "hypotheses": "For a width $k$, each center has prime neighbors at offsets $-1$, $1$, $-k$ and $k$. The larger center has offset $k+1$ or $k-1$ from the smaller.",
+          "reviewer": "site-review-qCCmxSMZA28E9kdFuMDIzfwv1kH3_5YBBozNJxBTRew",
+          "scope": "Comments, conjectured infinitude of the exceptions, line 11",
+          "source_statement": "The term k=13 is an exceptional case where n_1 - k = 5. The next such exception occurs at k=1273 (with n_1=1278 and n_2=2550). By the Hardy-Littlewood k-tuple conjecture, infinitely many such exceptions (with k == 13 (mod 30)) are expected."
+        },
+        "dependencies": "Mathlib natural number arithmetic and primality.",
+        "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+        "evidence": {
+          "audit_sha256": "7fbd66e3d3c489bfae68fc442f2e412f04e3c42f42330d3eacc21b47c87e384b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c1e11daf6db976ec79b72a16ded9042dc44f83ee6108d77e7d16bbd86a812888"
+        },
+        "nonvacuity": "Width thirteen and centers eighteen and thirty are verified concrete values from the source.",
+        "preparer": "site-publication-b22c015767ad0f144fa034bcee97dbda03aab3f3",
+        "reviewer": "site-review-qCCmxSMZA28E9kdFuMDIzfwv1kH3_5YBBozNJxBTRew",
+        "source_sha256": "da6c109b013b8f88ea621e2a9dbe810bb4785782a8379b80f04ae947549ad292",
+        "target_digest": "9a14bc0b324507da20c6cf3efc4842ea98f710fe059a552b2dc259c19d696054"
+      },
+      "source": {
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Comments, conjectured infinitude of the exceptions, line 11",
+        "path": "README.md",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+        "revision": "b22c015767ad0f144fa034bcee97dbda03aab3f3",
+        "sha256": "da6c109b013b8f88ea621e2a9dbe810bb4785782a8379b80f04ae947549ad292"
+      },
+      "state": "ready",
+      "target_digest": "9a14bc0b324507da20c6cf3efc4842ea98f710fe059a552b2dc259c19d696054"
     }
   }
 }
