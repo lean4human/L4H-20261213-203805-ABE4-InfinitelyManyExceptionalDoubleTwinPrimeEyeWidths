@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-203805-ABE4-InfinitelyManyExceptionalDoubleTwinPrimeEyeWidths",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9a14bc0b324507da20c6cf3efc4842ea98f710fe059a552b2dc259c19d696054",
+      "source": {
+        "revision": "b22c015767ad0f144fa034bcee97dbda03aab3f3",
+        "path": "README.md",
+        "sha256": "da6c109b013b8f88ea621e2a9dbe810bb4785782a8379b80f04ae947549ad292",
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Comments, conjectured infinitude of the exceptions, line 11",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every bound $B$ is there a width $k>B$ congruent to $13$ modulo $30$ with a strict double eye and smallest constituent prime $n_1-k=5$?",
+          "title": "Infinitely many exceptional double twin prime eye widths",
+          "value": "The conjecture asks whether the displayed exceptional examples extend to arbitrarily large widths."
+        },
+        "zh": {
+          "statement": "任给界 $B$，是否有模 $30$ 余 $13$ 且大于 $B$ 的列宽 $k$，使得严格的双孪生素数图形存在，且最小组成素数 $n_1-k=5$？",
+          "title": "例外双孪生素数图形列宽的无穷性",
+          "value": "该猜想询问已知的例外是否可以扩展到任意大的列宽。"
+        }
+      }
+    }
+  }
 }
